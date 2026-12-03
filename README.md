@@ -1,5 +1,3 @@
-看了下仓库，README 本身的结构不用动，但有两处新变化值得补进去：根目录多了 `img/`，`.obsidian/` 也已经按白名单追踪了一部分，而且里面确实带了 LaTeX 相关插件（`latex-delimiter-renderer`、`obsidian-latex-suite`），`obsidian-latex-suite` 的 `main.js` 也在版本库里。所以微调集中在**目录结构**和**如何使用**，其余保持不变。
-
 # Coding-learning-notes
 
 > C++ 算法的学习笔记。持续更新，欢迎 PR。
