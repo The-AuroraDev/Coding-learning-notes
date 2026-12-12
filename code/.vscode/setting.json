@@ -9,8 +9,6 @@
     "editor.parameterHints.enabled": false
   },
 
-
-  "editor.fontFamily": "'Maple Mono NF CN', 'Fira Code', 'Consolas', monospace",
   "editor.fontWeight": "500",
   "editor.fontSize": 15,
   "editor.lineHeight": 1.6,
@@ -31,5 +29,7 @@
         "settings": { "fontStyle": "italic" }
       }
     ]
-  }
+  },
+  "github.copilot.editor.enableAutoCompletions": false,
+  "chat.disableAIFeatures": true
 }
